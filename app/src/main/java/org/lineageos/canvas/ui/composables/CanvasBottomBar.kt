@@ -28,6 +28,7 @@ import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Draw
 import androidx.compose.material.icons.filled.Exposure
 import androidx.compose.material.icons.filled.Transform
+import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.HorizontalFloatingToolbar
@@ -110,6 +111,7 @@ fun CanvasBottomBar(
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun CancelActionFloatingButton(onClick: () -> Unit) {
     val description = stringResource(R.string.cancel_action)
@@ -128,6 +130,7 @@ private fun CancelActionFloatingButton(onClick: () -> Unit) {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ConfirmActionFloatingButton(onClick: () -> Unit) {
     val description = stringResource(R.string.confirm_action)
@@ -191,7 +194,7 @@ private fun RootHomeToolbar(
     }
 }
 
-@OptIn(ExperimentalMaterial3ExpressiveApi::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3ExpressiveApi::class)
 @Composable
 private fun CategoryToolbar(
     category: EditMode.Category,
@@ -236,6 +239,7 @@ private fun CategoryToolbar(
 /**
  * Undo/redo button.
  */
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 internal fun ActionButton(
     canDo: Boolean,
@@ -262,6 +266,7 @@ internal fun ActionButton(
 /**
  * [EditMode.Category] button.
  */
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun CategoryButton(
     category: EditMode.Category,
@@ -295,6 +300,7 @@ private fun CategoryButton(
 /**
  * [EditMode] button.
  */
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun EditModeButton(
     editMode: EditMode,

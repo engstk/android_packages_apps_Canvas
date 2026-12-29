@@ -31,6 +31,7 @@ import androidx.compose.material.icons.filled.FilterVintage
 import androidx.compose.material.icons.filled.Image
 import androidx.compose.material.icons.filled.Tonality
 import androidx.compose.material.icons.filled.WbCloudy
+import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -181,6 +182,7 @@ fun FiltersScreen(
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun FilterRail(
     selection: FilterSelection,
@@ -246,6 +248,7 @@ private fun FilterRail(
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun FilterSlider(
     selection: FilterSelection,
